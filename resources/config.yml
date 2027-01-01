@@ -1,0 +1,23 @@
+# エレベーターの設定
+#
+# 鉄ブロックの上に重量感圧板を置くとエレベーターになります。
+# その上でジャンプすると上へ、スニークすると下へ移動します（最大 distance-maximum ブロック）。
+
+# 使用に必要な権限: true = 全員 / op = OPのみ
+perm-to-use: true
+
+# 使用できるワールド（カンマ区切り / "*" で全ワールド）
+# 例: "world,lobby"
+world: "*"
+
+# 移動したときにチャットへメッセージを出すか
+show-message: true
+
+# 移動できる最大ブロック数
+distance-maximum: 15
+
+# 土台にするブロック（バニラのブロック名 / 旧数値ID 42 = iron_block）
+elevator-block: iron_block
+
+# 上に置く感圧板（旧数値ID 148 = heavy_weighted_pressure_plate）
+elevator-plate: heavy_weighted_pressure_plate
