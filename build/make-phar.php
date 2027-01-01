@@ -42,6 +42,10 @@ foreach($iterator as $file){
 	if(str_starts_with($relative, ".git/") || str_starts_with($relative, "build/")){
 		continue;
 	}
+	if(str_starts_with(basename($relative), ".")){
+		// .gitignore などのドットファイルは配布物に含めない
+		continue;
+	}
 	$phar->addFile($file->getPathname(), $relative);
 	$count++;
 }
