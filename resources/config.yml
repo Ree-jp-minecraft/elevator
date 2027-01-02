@@ -14,7 +14,7 @@ world: "*"
 show-message: true
 
 # 移動できる最大ブロック数
-distance-maximum: 15
+distance-maximum: 30
 
 # 土台にするブロック（バニラのブロック名 / 旧数値ID 42 = iron_block）
 elevator-block: iron_block

@@ -1,6 +1,6 @@
 name: Elevator
 main: Ree\elevator\main
-version: 2.0.0
+version: 2.0.1
 api: 5.0.0
 author: Ree-jp
 description: Convenient travel by elevator
